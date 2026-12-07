@@ -1,2 +1,6 @@
 hello   , !
+<<<<<<< HEAD
 how are you? i am
+=======
+how are you? i am bhim. hellow
+>>>>>>> 5cca707 (edited in source branch)
